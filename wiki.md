@@ -1,1 +1,0 @@
-![イメージ](C:\Users\Hara\Desktop\無題.png)
